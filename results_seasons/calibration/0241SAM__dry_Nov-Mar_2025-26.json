@@ -1,0 +1,219 @@
+{
+ "client": "0241SAM",
+ "target": "dry Nov-Mar 2025-26",
+ "name": "0241SAM__dry_Nov-Mar_2025-26",
+ "family": "poultry_incubation",
+ "period": "dry Nov-Mar 2025-26",
+ "fleet": "",
+ "season": "dry Nov-Mar",
+ "season_year": 2025,
+ "nameplate_W": 450.0,
+ "nameplate_source": "PUE info 09/2026 and O&M register: incubator, 450 W; survey 02/2026: Techma, bought 2025-09-11",
+ "windows": [
+  [
+   0,
+   1440
+  ]
+ ],
+ "func_time": 1440,
+ "func_cycle": 10,
+ "occasional_use": 1.0,
+ "random_var_w": 0.1,
+ "continuous": 1,
+ "cycles": [
+  {
+   "p1": 450.0,
+   "p2": 18.0,
+   "t1": 8,
+   "t2": 24,
+   "duty_cycle": 0.2502,
+   "ranges": [
+    [
+     0,
+     585
+    ],
+    [
+     1290,
+     1440
+    ]
+   ]
+  },
+  {
+   "p1": 450.0,
+   "p2": 18.0,
+   "t1": 3,
+   "t2": 14,
+   "duty_cycle": 0.1744,
+   "ranges": [
+    [
+     585,
+     765
+    ],
+    [
+     1065,
+     1290
+    ]
+   ]
+  },
+  {
+   "p1": 450.0,
+   "p2": 18.0,
+   "t1": 1,
+   "t2": 30,
+   "duty_cycle": 0.0323,
+   "ranges": [
+    [
+     765,
+     1065
+    ]
+   ]
+  }
+ ],
+ "p_i2_measured_W": 18.0,
+ "p_i2_W": 18.0,
+ "t1_high": 8,
+ "cycle_period": 15,
+ "retained_days": 127,
+ "running_days": 127,
+ "running_share": 1.0,
+ "criteria_seed_1": {
+  "NRMSE": 0.0927620097562481,
+  "LDC_err": 0.054559491296586216,
+  "FFT_err": 0.1070100878373522,
+  "err_E_pct": 1.932869167662336,
+  "err_P_pct": -10.59064121079776,
+  "err_LF": 0.09210542729140703
+ },
+ "criteria_seed_2": {
+  "NRMSE": 0.09113448813068184,
+  "LDC_err": 0.0538774299783055,
+  "FFT_err": 0.1174085116573532,
+  "err_E_pct": 1.7953240413085676,
+  "err_P_pct": -10.82739993515538,
+  "err_LF": 0.09308158665717547
+ },
+ "thresholds": {
+  "NRMSE": 0.1,
+  "LDC_err": 0.1,
+  "FFT_err": 0.2608453811024234,
+  "err_E_pct": 10.0,
+  "err_P_pct": 10.300341900495177,
+  "err_LF": 0.1
+ },
+ "chance": {
+  "NRMSE": 0.09328337077976198,
+  "LDC_err": 0.08364775650241947,
+  "FFT_err": 0.2608453811024234,
+  "err_E_pct": 8.24164333698765,
+  "err_P_pct": 10.300341900495177,
+  "err_LF": 0.07048101923040304
+ },
+ "realism": {
+  "daily_peak_P95_simulated_over_measured": 1.621487603305785,
+  "share_simulated_slots_above_measured_max": 0.1074728732638889
+ },
+ "J_arbitration": 0.1863022162004478,
+ "labels": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "median_running_peak_W": 236.0,
+ "n_geometries": 1,
+ "n_candidates": 44,
+ "penalty_weight": 0.1,
+ "replica_gap_W": 0.0
+}

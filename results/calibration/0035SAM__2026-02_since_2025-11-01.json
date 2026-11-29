@@ -1,0 +1,231 @@
+{
+ "client": "0035SAM",
+ "target": "2026-02 | since 2025-11-01",
+ "name": "0035SAM__2026-02_since_2025-11-01",
+ "family": "cold_chain",
+ "period": "2026-02",
+ "fleet": "since 2025-11-01",
+ "season": "dry Nov-Mar",
+ "season_year": 2025,
+ "nameplate_W": 276.0,
+ "nameplate_source": "survey 02/2026: Renz fridge, 276 W, bought 2025-09-11; the meter shows it from November 2025 (median daily peak 18 W in October 2025, 46 W in November 2025); appliance before unknown",
+ "windows": [
+  [
+   0,
+   420
+  ],
+  [
+   510,
+   735
+  ],
+  [
+   780,
+   1440
+  ]
+ ],
+ "func_time": 979,
+ "func_cycle": 30,
+ "occasional_use": 0.632,
+ "random_var_w": 0.1,
+ "continuous": 1,
+ "cycles": [
+  {
+   "p1": 276.0,
+   "p2": 5.5,
+   "t1": 1,
+   "t2": 999,
+   "duty_cycle": 0.001,
+   "ranges": [
+    [
+     510,
+     735
+    ],
+    [
+     780,
+     1050
+    ]
+   ]
+  },
+  {
+   "p1": 276.0,
+   "p2": 5.5,
+   "t1": 1,
+   "t2": 24,
+   "duty_cycle": 0.0398,
+   "ranges": [
+    [
+     390,
+     420
+    ],
+    [
+     1050,
+     1275
+    ]
+   ]
+  },
+  {
+   "p1": 276.0,
+   "p2": 5.5,
+   "t1": 3,
+   "t2": 25,
+   "duty_cycle": 0.1087,
+   "ranges": [
+    [
+     0,
+     390
+    ],
+    [
+     1275,
+     1440
+    ]
+   ]
+  }
+ ],
+ "p_i2_measured_W": 8.0,
+ "p_i2_W": 5.48,
+ "t1_high": 3,
+ "cycle_period": 30,
+ "retained_days": 19,
+ "running_days": 12,
+ "running_share": 0.632,
+ "criteria_seed_1": {
+  "NRMSE": 0.08991589331638389,
+  "LDC_err": 0.050871097762368846,
+  "FFT_err": 0.18057011830016523,
+  "err_E_pct": -0.4359727156365479,
+  "err_P_pct": -18.670100418241766,
+  "err_LF": 0.08684150216283054
+ },
+ "criteria_seed_2": {
+  "NRMSE": 0.09007408497399043,
+  "LDC_err": 0.05102088823196849,
+  "FFT_err": 0.16684797861087217,
+  "err_E_pct": -1.3583010755401603,
+  "err_P_pct": -18.96678799715607,
+  "err_LF": 0.08416888158977431
+ },
+ "thresholds": {
+  "NRMSE": 0.2,
+  "LDC_err": 0.1904767355994953,
+  "FFT_err": 0.39842096828057955,
+  "err_E_pct": 20.0,
+  "err_P_pct": 74.99999999999999,
+  "err_LF": 1.0
+ },
+ "chance": {
+  "NRMSE": 0.24697194013232088,
+  "LDC_err": 0.1904767355994953,
+  "FFT_err": 0.39842096828057955,
+  "err_E_pct": 26.579952631981072,
+  "err_P_pct": 74.99999999999999,
+  "err_LF": 0.14189200156337461
+ },
+ "realism": {
+  "daily_peak_P95_simulated_over_measured": 1.1069723018147093,
+  "share_simulated_slots_above_measured_max": 0.00046766493055555553
+ },
+ "J_arbitration": 0.20439170906019033,
+ "labels": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "median_running_peak_W": 59.0,
+ "n_geometries": 11,
+ "n_candidates": 484,
+ "penalty_weight": 0.1,
+ "replica_gap_W": 0.0
+}

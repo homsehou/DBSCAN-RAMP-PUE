@@ -1,0 +1,227 @@
+{
+ "client": "0243SAM",
+ "target": "dry mid Jul-mid Sep 2026",
+ "name": "0243SAM__dry_mid_Jul-mid_Sep_2026",
+ "family": "tailoring",
+ "period": "dry mid Jul-mid Sep 2026",
+ "fleet": "",
+ "season": "dry mid Jul-mid Sep",
+ "season_year": 2026,
+ "nameplate_W": 1800.0,
+ "nameplate_source": "O&M register l. 10: embroidery machine 250 W and stone-setting machine 1800 W (max 2800 W), 2025-09-10 (register l. 25: 400 W and 300 W); two machines behind one meter, modelled as one appliance at 1800 W, the machine that makes the 15-min peaks of 1.5 to 2 kW",
+ "windows": [
+  [
+   270,
+   645
+  ],
+  [
+   675,
+   1440
+  ]
+ ],
+ "func_time": 788,
+ "func_cycle": 5,
+ "occasional_use": 0.73,
+ "random_var_w": 0.0,
+ "continuous": 0,
+ "cycles": [
+  {
+   "p1": 1800.0,
+   "p2": 6.0,
+   "t1": 1,
+   "t2": 999,
+   "duty_cycle": 0.001,
+   "ranges": [
+    [
+     270,
+     645
+    ],
+    [
+     1080,
+     1440
+    ]
+   ]
+  },
+  {
+   "p1": 1800.0,
+   "p2": 6.0,
+   "t1": 1,
+   "t2": 32,
+   "duty_cycle": 0.0301,
+   "ranges": [
+    [
+     675,
+     870
+    ],
+    [
+     975,
+     1050
+    ]
+   ]
+  },
+  {
+   "p1": 1800.0,
+   "p2": 6.0,
+   "t1": 1,
+   "t2": 1,
+   "duty_cycle": 0.4656,
+   "ranges": [
+    [
+     870,
+     975
+    ],
+    [
+     1050,
+     1080
+    ]
+   ]
+  }
+ ],
+ "p_i2_measured_W": 6.0,
+ "p_i2_W": 6.0,
+ "t1_high": 1,
+ "cycle_period": 60,
+ "retained_days": 37,
+ "running_days": 27,
+ "running_share": 0.73,
+ "criteria_seed_1": {
+  "NRMSE": 0.1627221088089697,
+  "LDC_err": 0.12589356473933128,
+  "FFT_err": 0.3822428292586995,
+  "err_E_pct": 8.926321890004191,
+  "err_P_pct": -65.66019701542537,
+  "err_LF": 0.2209206231431073
+ },
+ "criteria_seed_2": {
+  "NRMSE": 0.16326164268361182,
+  "LDC_err": 0.12644026588558616,
+  "FFT_err": 0.3880132123107284,
+  "err_E_pct": 8.982560685363614,
+  "err_P_pct": -65.77599262240062,
+  "err_LF": 0.2221793787822034
+ },
+ "thresholds": {
+  "NRMSE": 0.2,
+  "LDC_err": 0.22435898910554455,
+  "FFT_err": 1.0204530949854125,
+  "err_E_pct": 20.0,
+  "err_P_pct": 162.8118712273653,
+  "err_LF": 1.0
+ },
+ "chance": {
+  "NRMSE": 0.26532618288792226,
+  "LDC_err": 0.22435898910554455,
+  "FFT_err": 1.0204530949854125,
+  "err_E_pct": 79.69631560510228,
+  "err_P_pct": 162.8118712273653,
+  "err_LF": 0.06049933658003454
+ },
+ "realism": {
+  "daily_peak_P95_simulated_over_measured": 0.20031090384188321,
+  "share_simulated_slots_above_measured_max": 0.0
+ },
+ "J_arbitration": 0.49660928026952944,
+ "labels": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "median_running_peak_W": 114.0,
+ "n_geometries": 12,
+ "n_candidates": 1008,
+ "penalty_weight": 0.1,
+ "replica_gap_W": 0.0
+}

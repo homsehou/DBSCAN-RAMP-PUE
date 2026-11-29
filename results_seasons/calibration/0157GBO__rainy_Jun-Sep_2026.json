@@ -1,0 +1,227 @@
+{
+ "client": "0157GBO",
+ "target": "rainy Jun-Sep 2026",
+ "name": "0157GBO__rainy_Jun-Sep_2026",
+ "family": "cold_chain",
+ "period": "rainy Jun-Sep 2026",
+ "fleet": "",
+ "season": "rainy Jun-Sep",
+ "season_year": 2026,
+ "nameplate_W": 276.0,
+ "nameplate_source": "O&M register and O&M analysis: freezer, 276 W; PUE info 09/2026: 275 W; survey 02/2026 (form entered as 0039GBO): Renz, 314 W",
+ "windows": [
+  [
+   0,
+   915
+  ],
+  [
+   1065,
+   1440
+  ]
+ ],
+ "func_time": 1260,
+ "func_cycle": 5,
+ "occasional_use": 1.0,
+ "random_var_w": 0.1,
+ "continuous": 1,
+ "cycles": [
+  {
+   "p1": 276.0,
+   "p2": 6.0,
+   "t1": 1,
+   "t2": 22,
+   "duty_cycle": 0.0427,
+   "ranges": [
+    [
+     435,
+     915
+    ],
+    [
+     1065,
+     1230
+    ]
+   ]
+  },
+  {
+   "p1": 276.0,
+   "p2": 6.0,
+   "t1": 10,
+   "t2": 7,
+   "duty_cycle": 0.575,
+   "ranges": [
+    [
+     360,
+     435
+    ],
+    [
+     1230,
+     1275
+    ]
+   ]
+  },
+  {
+   "p1": 276.0,
+   "p2": 6.0,
+   "t1": 10,
+   "t2": 7,
+   "duty_cycle": 0.5892,
+   "ranges": [
+    [
+     0,
+     360
+    ],
+    [
+     1275,
+     1440
+    ]
+   ]
+  }
+ ],
+ "p_i2_measured_W": 6.0,
+ "p_i2_W": 6.0,
+ "t1_high": 10,
+ "cycle_period": 30,
+ "retained_days": 100,
+ "running_days": 93,
+ "running_share": 0.93,
+ "criteria_seed_1": {
+  "NRMSE": 0.051767182189121984,
+  "LDC_err": 0.03327917179279942,
+  "FFT_err": 0.16946921934635553,
+  "err_E_pct": -0.38751717759173143,
+  "err_P_pct": -6.094144245422495,
+  "err_LF": 0.02639866720757933
+ },
+ "criteria_seed_2": {
+  "NRMSE": 0.05170596767414417,
+  "LDC_err": 0.032184183267761256,
+  "FFT_err": 0.1662219091104438,
+  "err_E_pct": -0.8417117147881925,
+  "err_P_pct": -5.722757250993242,
+  "err_LF": 0.022490606677917024
+ },
+ "thresholds": {
+  "NRMSE": 0.10834295513695019,
+  "LDC_err": 0.1,
+  "FFT_err": 0.22099723605511415,
+  "err_E_pct": 15.142341879297373,
+  "err_P_pct": 17.080116915236445,
+  "err_LF": 0.1
+ },
+ "chance": {
+  "NRMSE": 0.10834295513695019,
+  "LDC_err": 0.09884142192448749,
+  "FFT_err": 0.22099723605511415,
+  "err_E_pct": 15.142341879297373,
+  "err_P_pct": 17.080116915236445,
+  "err_LF": 0.04975528829900917
+ },
+ "realism": {
+  "daily_peak_P95_simulated_over_measured": 1.2891172349369453,
+  "share_simulated_slots_above_measured_max": 0.014500868055555555
+ },
+ "J_arbitration": 0.10507387257308892,
+ "labels": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "median_running_peak_W": 188.0,
+ "n_geometries": 6,
+ "n_candidates": 264,
+ "penalty_weight": 0.1,
+ "replica_gap_W": 0.0
+}

@@ -1,0 +1,231 @@
+{
+ "client": "0245SAM",
+ "target": "2026-09 16-30",
+ "name": "0245SAM__2026-09_16-30",
+ "family": "cold_chain",
+ "period": "2026-09 16-30",
+ "fleet": "",
+ "season": "rainy mid Sep-Oct",
+ "season_year": 2026,
+ "nameplate_W": 276.0,
+ "nameplate_source": "O&M register: freezer, 276 W, 2025-09-15; two meters (SMRSD-04-00037C6C, then SMRSD-04-0002BF47 from 2026-02-28); O&M analysis p. 25: freezer moved home in October 2025, meter not counting until its replacement, so 2025-10-14 to 2026-02-28 is not measured; PUE info 09/2026: fridge x2, 270 W, not seen at the meter (one day above 480 W)",
+ "windows": [
+  [
+   0,
+   630
+  ],
+  [
+   645,
+   1050
+  ],
+  [
+   1305,
+   1440
+  ]
+ ],
+ "func_time": 1170,
+ "func_cycle": 15,
+ "occasional_use": 0.857,
+ "random_var_w": 0.1,
+ "continuous": 1,
+ "cycles": [
+  {
+   "p1": 276.0,
+   "p2": 6.0,
+   "t1": 2,
+   "t2": 17,
+   "duty_cycle": 0.1076,
+   "ranges": [
+    [
+     570,
+     630
+    ],
+    [
+     645,
+     1050
+    ]
+   ]
+  },
+  {
+   "p1": 276.0,
+   "p2": 6.0,
+   "t1": 5,
+   "t2": 9,
+   "duty_cycle": 0.3511,
+   "ranges": [
+    [
+     555,
+     570
+    ],
+    [
+     1305,
+     1335
+    ]
+   ]
+  },
+  {
+   "p1": 276.0,
+   "p2": 6.0,
+   "t1": 15,
+   "t2": 5,
+   "duty_cycle": 0.7599,
+   "ranges": [
+    [
+     0,
+     555
+    ],
+    [
+     1335,
+     1440
+    ]
+   ]
+  }
+ ],
+ "p_i2_measured_W": 6.0,
+ "p_i2_W": 6.0,
+ "t1_high": 15,
+ "cycle_period": 15,
+ "retained_days": 14,
+ "running_days": 12,
+ "running_share": 0.857,
+ "criteria_seed_1": {
+  "NRMSE": 0.0781629283245226,
+  "LDC_err": 0.054543613963463,
+  "FFT_err": 0.10303738815890653,
+  "err_E_pct": -1.8794990275453742,
+  "err_P_pct": -12.876437226089005,
+  "err_LF": 0.05350375077475533
+ },
+ "criteria_seed_2": {
+  "NRMSE": 0.07854995907021196,
+  "LDC_err": 0.05335655558236164,
+  "FFT_err": 0.10272535257096432,
+  "err_E_pct": -0.6740757722617395,
+  "err_P_pct": -11.91427558649101,
+  "err_LF": 0.05408994903865316
+ },
+ "thresholds": {
+  "NRMSE": 0.2,
+  "LDC_err": 0.4129026781969329,
+  "FFT_err": 1.1946722422500053,
+  "err_E_pct": 20.0,
+  "err_P_pct": 84.3000773395205,
+  "err_LF": 1.0
+ },
+ "chance": {
+  "NRMSE": 0.4415147873302821,
+  "LDC_err": 0.4129026781969329,
+  "FFT_err": 1.1946722422500053,
+  "err_E_pct": 69.21993785160443,
+  "err_P_pct": 84.3000773395205,
+  "err_LF": 0.2430130722763117
+ },
+ "realism": {
+  "daily_peak_P95_simulated_over_measured": 0.7064243665216279,
+  "share_simulated_slots_above_measured_max": 0.0
+ },
+ "J_arbitration": 0.15876486483087437,
+ "labels": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "median_running_peak_W": 367.0,
+ "n_geometries": 10,
+ "n_candidates": 440,
+ "penalty_weight": 0.1,
+ "replica_gap_W": 0.0
+}

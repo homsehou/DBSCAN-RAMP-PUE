@@ -1,0 +1,579 @@
+day,running,out_of_service,fleet,period,season,season_year,target,cluster,retained
+2024-10-20,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-21,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-22,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-23,True,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,0,True
+2024-10-24,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-25,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-26,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-27,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-28,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-29,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-30,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-10-31,False,False,before 2025-11-01,rainy mid Sep-Oct 2024,rainy mid Sep-Oct,2024,rainy mid Sep-Oct 2024 | before 2025-11-01,-3,True
+2024-11-01,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-02,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-03,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-11-04,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-05,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-06,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-07,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-08,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-09,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-10,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-11,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-12,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-13,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-14,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-15,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-16,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-17,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-18,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2024-11-19,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2024-11-20,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-21,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-22,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-23,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-11-24,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-25,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-26,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-27,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-28,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-29,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-11-30,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-01,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-02,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-03,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-04,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-05,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-06,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-07,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-08,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-09,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-10,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-11,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-12,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-13,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-14,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-15,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-16,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-17,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-18,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-19,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-20,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-21,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-22,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-23,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-24,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-25,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2024-12-26,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2024-12-27,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2024-12-28,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-29,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2024-12-30,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2024-12-31,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-01,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-06,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-07,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-08,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-10,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-11,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-12,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-13,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-14,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-15,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-21,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-23,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-24,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-25,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-26,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-27,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2025-01-28,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-01-29,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-30,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-01-31,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-01,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-02,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-03,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-04,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-05,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-06,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-07,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-08,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-09,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-10,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-11,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-12,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-13,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-14,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-15,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-16,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-17,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-18,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-19,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-20,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-21,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-22,False,True,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-2,False
+2025-02-23,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-02-24,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-02-25,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-02-26,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-02-28,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-01,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2025-03-02,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2025-03-03,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2025-03-04,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-05,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-06,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-07,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-08,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-09,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-10,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-11,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-12,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-13,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-14,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-16,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-17,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-18,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-19,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-20,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-21,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2025-03-22,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-23,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-24,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-25,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-26,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-03-27,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-28,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-1,True
+2025-03-29,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-30,True,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,0,True
+2025-03-31,False,False,before 2025-11-01,dry Nov-Mar 2024-25,dry Nov-Mar,2024,dry Nov-Mar 2024-25 | before 2025-11-01,-3,True
+2025-04-01,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-02,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-03,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-04,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-05,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-08,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-09,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-10,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-11,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-12,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-13,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-14,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-15,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-16,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-17,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-18,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-19,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-20,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-21,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-22,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-23,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-24,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-25,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-04-27,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-28,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-29,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-04-30,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-01,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-02,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-03,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-04,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-05,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-06,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-07,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-08,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-09,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-10,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-11,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-12,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-13,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-14,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-15,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-16,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-17,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-18,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-19,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-20,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-21,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-22,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-23,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-24,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-25,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-26,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-27,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-28,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-29,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-05-30,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-05-31,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-01,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-02,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-03,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-04,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-1,False
+2025-06-05,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-06,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-09,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-10,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-11,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-12,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-13,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-14,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-15,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-16,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-17,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-18,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-19,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-21,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-22,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-23,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-24,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-25,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-26,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-27,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-28,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-06-29,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-06-30,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-02,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-03,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-07-04,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-07-05,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-07-06,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-07,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-11,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-12,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-13,True,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,0,True
+2025-07-15,False,False,before 2025-11-01,rainy Apr-mid Jul 2025,rainy Apr-mid Jul,2025,rainy Apr-mid Jul 2025 | before 2025-11-01,-3,True
+2025-07-16,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-17,True,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,0,True
+2025-07-18,True,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,0,True
+2025-07-19,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-20,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-24,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-25,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-26,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-27,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-30,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-07-31,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-01,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-02,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-03,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-04,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-05,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-06,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-07,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-08,True,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,0,True
+2025-08-09,False,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-3,True
+2025-08-11,True,False,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,0,True
+2025-08-12,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-13,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-16,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-17,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-18,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-19,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-20,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-21,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-22,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-23,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-24,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-25,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-26,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-27,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-28,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-29,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-30,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-08-31,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-01,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-02,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-05,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-06,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-07,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-08,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-09,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-10,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-11,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-14,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-15,False,True,before 2025-11-01,dry mid Jul-mid Sep 2025,dry mid Jul-mid Sep,2025,dry mid Jul-mid Sep 2025 | before 2025-11-01,-2,False
+2025-09-17,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-09-18,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-09-19,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-09-21,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-09-22,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-09-23,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-09-24,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-09-25,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-09-26,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-1,False
+2025-09-27,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-09-28,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-09-29,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-02,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-03,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-06,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-07,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-08,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-09,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-10,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-11,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-12,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-13,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-14,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-15,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-16,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-17,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-18,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-19,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-20,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-21,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-22,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-23,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-24,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-25,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-1,False
+2025-10-26,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-27,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-28,True,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,0,True
+2025-10-29,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-10-30,False,False,before 2025-11-01,rainy mid Sep-Oct 2025,rainy mid Sep-Oct,2025,rainy mid Sep-Oct 2025 | before 2025-11-01,-3,True
+2025-11-01,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-02,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-03,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-04,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-05,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-06,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-07,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-08,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-09,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-10,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-11,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-12,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-13,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-14,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-15,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-16,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-17,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-18,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-11-19,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-22,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-23,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-24,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-27,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-29,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-11-30,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-01,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-04,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-05,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-06,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-07,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-08,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-09,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-11,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-13,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-14,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-15,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-16,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-19,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-20,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-21,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-22,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-23,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-24,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-25,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-26,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-27,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-28,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-29,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2025-12-30,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2025-12-31,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-01,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-02,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-03,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-04,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-05,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-06,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-07,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-08,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-09,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-10,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-11,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-12,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-13,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-14,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-15,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-16,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-17,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-18,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-19,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-20,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-21,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-22,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-23,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-24,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-25,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-01-26,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-27,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-28,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-29,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-30,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-01-31,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-03,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-02-04,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-05,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-02-07,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-02-08,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-02-09,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-10,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-12,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-02-13,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-02-16,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-17,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-1,False
+2026-02-18,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-19,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-20,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-21,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-22,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-23,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-24,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-25,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-02-28,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-03-01,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-02,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-03,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-04,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-03-07,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-08,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-03-09,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-10,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-11,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-12,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-03-13,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-14,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-1,False
+2026-03-15,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-16,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-17,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-21,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-03-22,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-23,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-24,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-25,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-26,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-27,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-28,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-29,False,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,-3,True
+2026-03-30,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-03-31,True,False,since 2025-11-01,dry Nov-Mar 2025-26,dry Nov-Mar,2025,dry Nov-Mar 2025-26 | since 2025-11-01,0,True
+2026-04-01,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-1,True
+2026-04-02,False,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-3,True
+2026-04-06,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-07,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-1,True
+2026-04-08,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-1,True
+2026-04-09,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-1,True
+2026-04-10,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-1,True
+2026-04-11,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-1,True
+2026-04-12,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-13,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-14,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-15,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-16,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-17,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-18,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-19,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-20,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-21,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-22,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-23,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-24,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-25,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-26,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-27,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-28,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-29,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-04-30,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-05-20,False,True,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-2,False
+2026-06-07,False,True,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-2,False
+2026-06-08,False,True,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-2,False
+2026-06-21,False,True,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,-2,False
+2026-07-05,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-07-09,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-07-10,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-07-13,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-07-15,True,False,since 2025-11-01,rainy Apr-mid Jul 2026,rainy Apr-mid Jul,2026,rainy Apr-mid Jul 2026 | since 2025-11-01,0,True
+2026-07-16,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-17,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-18,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-19,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-22,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-24,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-26,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-07-28,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-07-29,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-01,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-03,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-07,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-08,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-09,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-10,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-11,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-13,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-14,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-19,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-20,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-21,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-22,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-23,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-08-24,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-1,False
+2026-08-25,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-1,False
+2026-08-26,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-08-31,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-09-01,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-02,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-09-03,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-09-04,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-05,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-09-07,False,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,-3,True
+2026-09-08,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-09,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-10,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-12,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-13,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-14,True,False,since 2025-11-01,dry mid Jul-mid Sep 2026,dry mid Jul-mid Sep,2026,dry mid Jul-mid Sep 2026 | since 2025-11-01,0,True
+2026-09-16,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-17,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-09-19,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True
+2026-09-20,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-21,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-22,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-23,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-24,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-25,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-26,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True
+2026-09-27,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-28,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-09-29,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-09-30,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-01,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-10-02,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-10-03,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-04,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-05,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-06,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-07,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-11,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-12,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-13,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-14,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True
+2026-10-15,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-10-16,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True
+2026-10-17,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-18,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-19,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-10-20,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-21,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-22,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-23,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-24,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True
+2026-10-25,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-26,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True
+2026-10-27,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-28,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-29,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,0,True
+2026-10-30,False,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-3,True
+2026-10-31,True,False,since 2025-11-01,rainy mid Sep-Oct 2026,rainy mid Sep-Oct,2026,rainy mid Sep-Oct 2026 | since 2025-11-01,-1,True

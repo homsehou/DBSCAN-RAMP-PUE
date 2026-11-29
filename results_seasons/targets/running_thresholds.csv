@@ -1,0 +1,15 @@
+client,how,running_threshold_W,separability
+0017SAM,"Otsu, 2 groups",47.1,0.707
+0018SAM,"Otsu, 2 groups",45.7,0.678
+0035SAM,"Otsu, 2 groups",18.1,0.64
+0151GBO,"Otsu, 2 groups",46.7,0.906
+0152GBO,"Otsu, 2 groups",47.6,0.638
+0016GBO,"Otsu, 2 groups",57.8,0.483
+0043SAM,"Otsu, 2 groups",184.0,0.888
+0097SAM,"Otsu, 2 groups",66.3,0.906
+0154GBO,"Otsu, 2 groups",23.1,0.902
+0157GBO,"Otsu, 2 groups",20.9,0.963
+0242SAM,"Otsu, 2 groups",33.4,0.951
+0241SAM,"Otsu, 2 groups",19.4,0.949
+0245SAM,"Otsu, 2 groups",48.6,0.96
+0243SAM,"Otsu, 2 groups",8.4,0.484

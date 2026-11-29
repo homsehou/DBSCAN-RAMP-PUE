@@ -1,0 +1,223 @@
+{
+ "client": "0151GBO",
+ "target": "rainy Jun-Sep 2025 | before 2025-09-17",
+ "name": "0151GBO__rainy_Jun-Sep_2025_before_2025-09-17",
+ "family": "cold_chain",
+ "period": "rainy Jun-Sep 2025",
+ "fleet": "before 2025-09-17",
+ "season": "rainy Jun-Sep",
+ "season_year": 2025,
+ "nameplate_W": 220.0,
+ "nameplate_source": "no dated source for the appliance used before 2025-09-17",
+ "windows": [
+  [
+   0,
+   975
+  ],
+  [
+   1080,
+   1440
+  ]
+ ],
+ "func_time": 1001,
+ "func_cycle": 5,
+ "occasional_use": 0.383,
+ "random_var_w": 0.1,
+ "continuous": 1,
+ "cycles": [
+  {
+   "p1": 220.0,
+   "p2": 10.0,
+   "t1": 5,
+   "t2": 25,
+   "duty_cycle": 0.164,
+   "ranges": [
+    [
+     855,
+     975
+    ],
+    [
+     1080,
+     1440
+    ]
+   ]
+  },
+  {
+   "p1": 220.0,
+   "p2": 10.0,
+   "t1": 9,
+   "t2": 14,
+   "duty_cycle": 0.3888,
+   "ranges": [
+    [
+     495,
+     690
+    ]
+   ]
+  },
+  {
+   "p1": 220.0,
+   "p2": 10.0,
+   "t1": 3,
+   "t2": 32,
+   "duty_cycle": 0.0854,
+   "ranges": [
+    [
+     0,
+     495
+    ],
+    [
+     690,
+     855
+    ]
+   ]
+  }
+ ],
+ "p_i2_measured_W": 10.0,
+ "p_i2_W": 10.0,
+ "t1_high": 9,
+ "cycle_period": 30,
+ "retained_days": 60,
+ "running_days": 23,
+ "running_share": 0.383,
+ "criteria_seed_1": {
+  "NRMSE": 0.07446143738840386,
+  "LDC_err": 0.04502053932043732,
+  "FFT_err": 0.3288354626779753,
+  "err_E_pct": -3.3081555677771664,
+  "err_P_pct": -13.044979469951482,
+  "err_LF": 0.05581202403493701
+ },
+ "criteria_seed_2": {
+  "NRMSE": 0.07286262277592777,
+  "LDC_err": 0.041266141469302284,
+  "FFT_err": 0.35841058671696957,
+  "err_E_pct": -1.1256323695183348,
+  "err_P_pct": -11.688363195222166,
+  "err_LF": 0.05961607744735842
+ },
+ "thresholds": {
+  "NRMSE": 0.2,
+  "LDC_err": 0.4322390090933655,
+  "FFT_err": 0.38559185047936567,
+  "err_E_pct": 20.0,
+  "err_P_pct": 78.65061590145602,
+  "err_LF": 1.0
+ },
+ "chance": {
+  "NRMSE": 0.4592032148633965,
+  "LDC_err": 0.4322390090933655,
+  "FFT_err": 0.38559185047936567,
+  "err_E_pct": 79.02441521665389,
+  "err_P_pct": 78.65061590145602,
+  "err_LF": 0.2229298156714095
+ },
+ "realism": {
+  "daily_peak_P95_simulated_over_measured": 0.8333333333333336,
+  "share_simulated_slots_above_measured_max": 0.0
+ },
+ "J_arbitration": 0.1432028331866127,
+ "labels": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "median_running_peak_W": 140.0,
+ "n_geometries": 8,
+ "n_candidates": 352,
+ "penalty_weight": 0.1,
+ "replica_gap_W": 0.0
+}
