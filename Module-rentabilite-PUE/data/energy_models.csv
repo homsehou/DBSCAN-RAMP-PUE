@@ -1,0 +1,47 @@
+code,unit,model,season,season_year,month,kWh_day_target,gap_pct,kWh_day_model
+0043SAM,season,0043SAM__dry_Nov-Mar_2025-26,dry Nov-Mar,2025,,14.098,1.371,14.2913
+0043SAM,season,0043SAM__dry_mid_Jul-mid_Sep_2025,dry mid Jul-mid Sep,2025,,18.629,-3.581,17.9619
+0043SAM,season,0043SAM__dry_mid_Jul-mid_Sep_2026,dry mid Jul-mid Sep,2026,,15.419,2.592,15.8186
+0043SAM,season,0043SAM__rainy_Apr-mid_Jul_2025,rainy Apr-mid Jul,2025,,12.931,0.324,12.9729
+0043SAM,season,0043SAM__rainy_Apr-mid_Jul_2026,rainy Apr-mid Jul,2026,,22.453,-4.336,21.4794
+0043SAM,season,0043SAM__rainy_mid_Sep-Oct_2025,rainy mid Sep-Oct,2025,,27.272,2.202,27.8724
+0043SAM,season,0043SAM__rainy_mid_Sep-Oct_2026,rainy mid Sep-Oct,2026,,23.039,-2.38,22.4906
+0097SAM,season,0097SAM__dry_Nov-Mar_2024-25,dry Nov-Mar,2024,,9.626,-0.454,9.5823
+0097SAM,season,0097SAM__dry_Nov-Mar_2025-26,dry Nov-Mar,2025,,11.023,-1.734,10.8319
+0097SAM,season,0097SAM__dry_mid_Jul-mid_Sep_2025,dry mid Jul-mid Sep,2025,,17.147,-0.545,17.0536
+0097SAM,season,0097SAM__dry_mid_Jul-mid_Sep_2026,dry mid Jul-mid Sep,2026,,20.244,0.614,20.3683
+0097SAM,season,0097SAM__rainy_Apr-mid_Jul_2025,rainy Apr-mid Jul,2025,,12.155,-1.911,11.9227
+0097SAM,season,0097SAM__rainy_Apr-mid_Jul_2026,rainy Apr-mid Jul,2026,,11.922,-0.112,11.9086
+0097SAM,season,0097SAM__rainy_mid_Sep-Oct_2025,rainy mid Sep-Oct,2025,,13.538,-1.01,13.4013
+0097SAM,season,0097SAM__rainy_mid_Sep-Oct_2026,rainy mid Sep-Oct,2026,,19.998,1.031,20.2042
+0154GBO,season,0154GBO__dry_Nov-Apr_2024-25,dry Nov-Apr,2024,,7.855,-2.725,7.6409
+0154GBO,season,0154GBO__dry_Nov-Apr_2025-26,dry Nov-Apr,2025,,4.627,-2.945,4.4908
+0154GBO,season,0154GBO__rainy_Jun-Sep_2025,rainy Jun-Sep,2025,,6.148,-1.93,6.0293
+0154GBO,season,0154GBO__rainy_Jun-Sep_2026,rainy Jun-Sep,2026,,4.729,-0.301,4.7148
+0157GBO,season,0157GBO__dry_Nov-Apr_2025-26,dry Nov-Apr,2025,,2.837,1.002,2.8654
+0157GBO,season,0157GBO__rainy_Jun-Sep_2026,rainy Jun-Sep,2026,,1.391,-0.388,1.3856
+0241SAM,season,0241SAM__dry_Nov-Mar_2025-26,dry Nov-Mar,2025,,2.108,1.933,2.1487
+0241SAM,season,0241SAM__dry_mid_Jul-mid_Sep_2026,dry mid Jul-mid Sep,2026,,2.425,0.866,2.446
+0241SAM,season,0241SAM__rainy_Apr-mid_Jul_2026,rainy Apr-mid Jul,2026,,2.03,0.293,2.036
+0241SAM,season,0241SAM__rainy_mid_Sep-Oct_2025,rainy mid Sep-Oct,2025,,2.838,-0.035,2.837
+0241SAM,season,0241SAM__rainy_mid_Sep-Oct_2026,rainy mid Sep-Oct,2026,,2.343,0.041,2.344
+0242SAM,season,0242SAM__dry_Nov-Mar_2025-26,dry Nov-Mar,2025,,1.023,-0.271,1.0202
+0242SAM,season,0242SAM__dry_mid_Jul-mid_Sep_2026,dry mid Jul-mid Sep,2026,,0.844,-1.115,0.8346
+0242SAM,season,0242SAM__rainy_Apr-mid_Jul_2026,rainy Apr-mid Jul,2026,,0.991,-0.365,0.9874
+0242SAM,season,0242SAM__rainy_mid_Sep-Oct_2025,rainy mid Sep-Oct,2025,,0.808,-2.658,0.7865
+0242SAM,season,0242SAM__rainy_mid_Sep-Oct_2026,rainy mid Sep-Oct,2026,,1.07,-0.806,1.0614
+0243SAM,season,0243SAM__dry_Nov-Mar_2025-26,dry Nov-Mar,2025,,0.629,9.37,0.6879
+0243SAM,season,0243SAM__dry_mid_Jul-mid_Sep_2026,dry mid Jul-mid Sep,2026,,0.328,8.926,0.3573
+0243SAM,season,0243SAM__rainy_Apr-mid_Jul_2026,rainy Apr-mid Jul,2026,,0.453,-2.696,0.4408
+0243SAM,season,0243SAM__rainy_mid_Sep-Oct_2025,rainy mid Sep-Oct,2025,,0.256,20.86,0.3094
+0243SAM,season,0243SAM__rainy_mid_Sep-Oct_2026,rainy mid Sep-Oct,2026,,0.265,-4.041,0.2543
+0245SAM,season,0245SAM__dry_Nov-Mar_2025-26,dry Nov-Mar,2025,,1.946,3.592,2.0159
+0245SAM,season,0245SAM__rainy_Apr-mid_Jul_2026,rainy Apr-mid Jul,2026,,0.589,0.305,0.5908
+0245SAM,season,0245SAM__rainy_mid_Sep-Oct_2025,rainy mid Sep-Oct,2025,,0.487,-1.773,0.4784
+0245SAM,season,0245SAM__rainy_mid_Sep-Oct_2026,rainy mid Sep-Oct,2026,,2.217,-0.863,2.1979
+0154GBO,month,0154GBO__2025-05,outside the seasons,2025,2025-05,9.104,-2.136,8.9095
+0154GBO,month,0154GBO__2025-10,outside the seasons,2025,2025-10,4.446,-2.145,4.3506
+0154GBO,month,0154GBO__2026-10,outside the seasons,2026,2026-10,5.864,-4.359,5.6084
+0157GBO,month,0157GBO__2025-10,outside the seasons,2025,2025-10,1.362,0.67,1.3711
+0157GBO,month,0157GBO__2026-05,outside the seasons,2026,2026-05,2.308,-1.078,2.2831
+0157GBO,month,0157GBO__2026-10,outside the seasons,2026,2026-10,2.161,1.524,2.1939

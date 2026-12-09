@@ -1,0 +1,7 @@
+# Raw files with names never enter the repository
+*.xlsx
+*local.json
+# Working notes kept offline
+REPRISE_*.md
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,9 @@
+code,family,site,installed,installed_source,price,other_costs,working_capital,lease_total,lease_months,lifetime_years,cost_source
+0097SAM,mill,SAM,2025-12,business case of 08/12/2025 (date of the investment to confirm),796500.0,0.0,0.0,0.0,0,10,"business case of 08/12/2025, sheet of the mill (cell W8); no lease"
+0043SAM,mill,SAM,2025-02,UPEs masterfile 1PWR-INC: motor of 25/02/2025,325000.0,0.0,0.0,211250.0,12,10,"GERES payment schedule, sheet 1"
+0154GBO,mill,GBO,2025-01,UPEs masterfile 1PWR-INC: mill of 24/01/2025,552000.0,0.0,0.0,358800.0,18,10,"GERES payment schedule, sheet 1"
+0243SAM,tailoring,SAM,2025-09,O&M register: machines of 10/09/2025,475000.0,38000.0,9000.0,306950.0,18,10,"GERES payment schedule, sheet 1"
+0242SAM,cold,SAM,2025-09,survey 02/2026: freezer bought 17/09/2025,250000.0,47000.0,25512.0,147998.0,12,10,"GERES payment schedule, sheet 1"
+0157GBO,cold,GBO,2025-09,"O&M register: freezer, study start 16/09/2025 (DBSCAN-RAMP-PUE)",250000.0,47000.0,25512.0,147998.0,12,10,"GERES payment schedule, sheet 1"
+0245SAM,cold,SAM,2025-09,O&M register: freezer of 15/09/2025,240000.0,50000.0,68500.0,135300.0,12,10,"GERES payment schedule, sheet 1"
+0241SAM,incubator,SAM,2025-09,survey 02/2026: incubator bought 11/09/2025,735000.0,40000.0,0.0,469750.0,18,10,"GERES payment schedule, sheet 1"
